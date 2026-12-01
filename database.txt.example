@@ -1,0 +1,5 @@
+# انسخ هذا الملف باسم database.txt وضع رابط قاعدة PostgreSQL في سطر واحد.
+# بدون ملف database.txt يشتغل البرنامج على SQLite تلقائياً.
+# الصيغة:  postgresql://المستخدم:كلمة_المرور@العنوان:5432/اسم_القاعدة
+# سيرفر خارجي يطلب SSL: أضف في آخر الرابط  ?sslmode=require
+postgresql://wallet_user:كلمة_السر@127.0.0.1:5432/wallet

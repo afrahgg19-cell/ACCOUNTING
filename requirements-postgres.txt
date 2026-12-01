@@ -1,0 +1,2 @@
+# للعمل على PostgreSQL (اختياري): pip install -r requirements-postgres.txt
+psycopg[binary]>=3.1
